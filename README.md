@@ -1,8 +1,4 @@
-Absolutely 👍 Here’s a clean `README.md` you can put in your repo for the **Android → macOS Soulseek Sync** script:
 
----
-
-````markdown
 # Android Music Sync
 
 A simple Python script to **sync music from an Android phone (Soulseek folder) to macOS**, preserving folder structure.  
@@ -36,7 +32,6 @@ It uses **ADB (Android Debug Bridge)** to detect and copy files.
 1. Verify ADB sees your phone:
    ```bash
    adb devices
-````
 
 Output should list your device as `device`.
 
